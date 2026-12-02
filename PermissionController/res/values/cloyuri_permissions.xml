@@ -1,0 +1,6 @@
+<resources>
+    <string name="cloyuri_permission_center">Permission center</string>
+    <string name="cloyuri_permission_sensors">Sensors</string>
+    <string name="cloyuri_permission_app_list">Installed app list</string>
+    <string name="cloyuri_permission_clipboard">Clipboard access</string>
+</resources>

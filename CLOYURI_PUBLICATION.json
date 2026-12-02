@@ -1,0 +1,9 @@
+{
+  "path": "packages/modules/Permission",
+  "repository": "cloyuri_android_packages_modules_Permission",
+  "source_revision": "1413bc9365d7be04809ad0b4c0b598638c3bf5b8",
+  "excluded_files": [],
+  "history": "Current source snapshot; upstream ancestry is not included.",
+  "upstream": "https://android.googlesource.com/platform/packages/modules/Permission",
+  "test_signing_files": "Public upstream fixtures byte-verified against AOSP."
+}
